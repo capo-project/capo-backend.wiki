@@ -20,3 +20,5 @@ DevOps 및 클라우드 : AWS EC2, AWS Bucket, Docker, docker-compose, Github Ac
 
 ## ERD
 ![스크린샷 2024-12-14 오후 4 09 35](https://github.com/user-attachments/assets/48b059b8-baaf-442f-99c1-d2d28a158444)
+
+## 📝 도메인 기능 정리
