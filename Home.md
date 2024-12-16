@@ -13,7 +13,7 @@ DataBase: RDS Mysql8.0, Elastic Cache(도입 예정) <br/>
 DevOps 및 클라우드 : AWS EC2, AWS Bucket, Docker, docker-compose, Github Actions <br/>
 개발 환경 : Intellij IDEA, VS Code, Docker
 버전관리 시스템 : Git
-기타 협업 환경 : Notion, Discord
+기타 협업 환경 : Notion, Discord, Github Wiki 및 Issue
 
 ## System 인프라 아키텍처
 ![image (1)](https://github.com/user-attachments/assets/3bbb7818-35cb-40c3-a5b1-4be03287049f)
