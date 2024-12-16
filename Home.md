@@ -7,10 +7,10 @@
 포토카드 거래를 위한 온라인 플랫폼으로, 다양한 아이돌과 캐릭터의 포토카드를 손쉽게 거래할 수 있도록 안전한 거래 환경을 제공하는 거래 웹사이트
 
 ## 사용언어 및 개발 환경 
-Backend: Java, Spring Boot, Spring JPA
-FrontEnd: NextJs, TypeScript, React
-DataBase: RDS Mysql8.0, Elastic Cache(도입 예정)
-DevOps 및 클라우드 : AWS EC2, AWS Bucket, Docker, docker-compose, Github Actions
+Backend: Java, Spring Boot, Spring JPA <br/>
+FrontEnd: NextJs, TypeScript, React <br/>
+DataBase: RDS Mysql8.0, Elastic Cache(도입 예정) <br/>
+DevOps 및 클라우드 : AWS EC2, AWS Bucket, Docker, docker-compose, Github Actions <br/>
 
 
 ## System 인프라 아키텍처
