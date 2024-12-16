@@ -13,12 +13,10 @@
 
 <br/>
 
-## 4. Projects에 맡는 itzip_backend 클릭
-![image](https://github.com/ITZipProject/itzip_back/assets/62438578/b3c01f6d-9500-4397-a0be-306afb1875f7)
 
 <br>
 
-## 5. title , description 부분 내용 기입
+## 4. title , description 부분 내용 기입
 - 한국어로 기능에 대해 자세히 기입
 
 - ex) title > Config: Spring Security 기본 설정
@@ -30,7 +28,7 @@
 
 <br/>
 
-## 6. 마일 스톤 설정 
+## 5. 마일 스톤 설정 
 - **milestones 클릭**
     ![image](https://github.com/ITZipProject/itzip_back/assets/62438578/1053c8d0-e82f-4850-81f2-36264c9f9df7)   
 
