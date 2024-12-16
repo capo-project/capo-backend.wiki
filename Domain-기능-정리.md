@@ -1,16 +1,16 @@
-### User 도메인 
+### User - 유저
 
 
-### Product (포토카드)
+### Product - 포토카드 상품
 
 
-### TemporarilyProduct (임시저장)
+### TemporarilyProduct - 포토카드 상품 임시저장
 
 
-### File
+### File - 파일
 
-### Mail 
+### Mail - 메일
 
-### Alert
+### Alert - 알림
 
-### Order
+### Order - 주문
