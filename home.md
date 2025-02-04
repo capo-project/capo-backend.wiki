@@ -12,7 +12,7 @@
 ## 사용언어 및 개발 환경 
 Backend: Java, Spring Boot, Spring JPA <br/>
 FrontEnd: NextJs, TypeScript, React <br/>
-DataBase: RDS Mysql8.0, Elastic Cache(도입 예정) <br/>
+DataBase: RDS Mysql8.0, Elastic Cache <br/>
 DevOps 및 클라우드 : AWS EC2, AWS Bucket, Docker, docker-compose, Github Actions <br/>
 개발 환경 : Intellij IDEA, VS Code, Docker <br/>
 버전관리 시스템 : Git <br/>
